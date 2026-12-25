@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<title>插画预览</title>
+<style>body{margin:0;padding:20px;background:#0d1c46;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}svg{width:100%;height:auto;display:block}</style>
+<body>
+<script src="draw.js"></script>
+<script>P.forEach((f,i)=>{sd=i*97+7;const d=document.createElement('div');d.innerHTML=f();document.body.append(d)})</script>
+</body>
+</html>

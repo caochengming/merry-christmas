@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+venv/
+fonts/*.ttf
+assets/f/
+assets/art/*.webp
+music/synth
+music/raw.wav
+music/score.json
+music/len.txt
